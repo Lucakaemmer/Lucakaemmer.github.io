@@ -1,6 +1,6 @@
 {
   "coauthors": {
-    "Hebart M.": 5,
+    "Hebart M.": 7,
     "Kroell L.": 3,
     "Knapen T.": 3,
     "Rolfs M.": 3,
@@ -8,13 +8,19 @@
     "Fooken J.": 2,
     "Spering M.": 2,
     "Kroner A.": 1,
-    "Amme C.": 1,
-    "Sulewski P.": 1,
-    "Kietzmann T.": 1,
+    "Amme C.": 2,
+    "Sulewski P.": 2,
+    "Kietzmann T.": 2,
     "Grundei M.": 1,
     "Schmidt T.": 1,
     "Nierhaus T.": 1,
-    "Blankenburg F.": 1
+    "Blankenburg F.": 1,
+    "Zerbe J.": 1,
+    "Roth J.": 1,
+    "Gifford A.": 1,
+    "Bonner M.": 1,
+    "Cichy R.": 1,
+    "Groen I.": 1
   },
   "coauthor_pairs": [
     [
@@ -42,12 +48,84 @@
       "Schmidt T."
     ],
     [
+      "Bonner M.",
+      "Cichy R."
+    ],
+    [
+      "Bonner M.",
+      "Gifford A."
+    ],
+    [
+      "Bonner M.",
+      "Groen I."
+    ],
+    [
+      "Bonner M.",
+      "Hebart M."
+    ],
+    [
+      "Bonner M.",
+      "Roth J."
+    ],
+    [
+      "Bonner M.",
+      "Zerbe J."
+    ],
+    [
+      "Cichy R.",
+      "Gifford A."
+    ],
+    [
+      "Cichy R.",
+      "Groen I."
+    ],
+    [
+      "Cichy R.",
+      "Hebart M."
+    ],
+    [
+      "Cichy R.",
+      "Roth J."
+    ],
+    [
+      "Cichy R.",
+      "Zerbe J."
+    ],
+    [
       "Fooken J.",
       "Kreyenmeier P."
     ],
     [
       "Fooken J.",
       "Spering M."
+    ],
+    [
+      "Gifford A.",
+      "Groen I."
+    ],
+    [
+      "Gifford A.",
+      "Hebart M."
+    ],
+    [
+      "Gifford A.",
+      "Roth J."
+    ],
+    [
+      "Gifford A.",
+      "Zerbe J."
+    ],
+    [
+      "Groen I.",
+      "Hebart M."
+    ],
+    [
+      "Groen I.",
+      "Roth J."
+    ],
+    [
+      "Groen I.",
+      "Zerbe J."
     ],
     [
       "Grundei M.",
@@ -79,7 +157,15 @@
     ],
     [
       "Hebart M.",
+      "Roth J."
+    ],
+    [
+      "Hebart M.",
       "Sulewski P."
+    ],
+    [
+      "Hebart M.",
+      "Zerbe J."
     ],
     [
       "Kietzmann T.",
@@ -104,6 +190,10 @@
     [
       "Nierhaus T.",
       "Schmidt T."
+    ],
+    [
+      "Roth J.",
+      "Zerbe J."
     ]
   ]
 }
