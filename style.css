@@ -828,8 +828,7 @@ h1, h2, h3, h4 {
 }
 
 /* Institution emblem on the right of each talk (white disc so dark-line
-   seals stay visible in dark mode). 3.95rem matches the height of the
-   three text lines (title, talk title, authors). */
+   seals stay visible in dark mode). */
 .pub-group--talks .pub-meta {
   align-self: center;
 }
@@ -837,8 +836,8 @@ h1, h2, h3, h4 {
 .pub-logo {
   box-sizing: border-box;
   display: block;
-  width: 3.95rem;
-  height: 3.95rem;
+  width: 2.77rem;
+  height: 2.77rem;
   padding: 2px;
   object-fit: contain;
   background: #ffffff;
