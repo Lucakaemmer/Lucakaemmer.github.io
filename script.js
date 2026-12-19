@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function () {
             highlight:  { background: light ? '#c8daf0' : '#373e47', border: light ? '#0969da' : '#4f8ef7' },
             hover:      { background: light ? '#c8daf0' : '#373e47', border: light ? '#0969da' : '#4f8ef7' }
           },
-          font: { color: light ? '#1f2328' : '#c9d1d9', size: 12, face: 'Inter, sans-serif' }
+          font: { color: light ? '#1f2328' : '#c9d1d9', size: 11, face: 'Inter, sans-serif' }
         },
         luca: {
           color: {
@@ -90,7 +90,8 @@ document.addEventListener('DOMContentLoaded', function () {
           nodeList.push({
             id: id,
             label: name,
-            size: Math.max(12, Math.min(24, 10 + count * 2)),
+            // Size grows only with the number of shared papers/contributions
+            size: 4 + count * 2,
             shape: 'dot',
             color: c.coauthor.color,
             font: c.coauthor.font

@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: scholar-sync
+  cancel-in-progress: true
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -22,14 +26,22 @@ jobs:
         run: pip install requests beautifulsoup4
 
       - name: Fetch publications
-        run: python scripts/fetch_publications.py
+        run: python scripts/fetch_publications.py --summary "$RUNNER_TEMP/summary.md"
 
-      - name: Commit changes if any
+      - name: Show report
+        if: always()
+        run: cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+
+      - name: Commit and publish changes
         run: |
+          if git diff --quiet; then
+            echo "No new publications — nothing to commit."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet && echo "No new publications — nothing to commit." || (
-            git add publications.html scripts/publications.json scripts/coauthors.json &&
-            git commit -m "Auto-sync publications from Google Scholar" &&
-            git push
-          )
+          git add publications.html scripts/publications.json scripts/coauthors.json
+          git commit -m "Auto-sync publications from Google Scholar" -m "$(cat "$RUNNER_TEMP/summary.md")"
+          # Pick up any edits pushed while this job ran, then publish
+          git pull --rebase origin main
+          git push origin HEAD:main

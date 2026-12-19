@@ -793,3 +793,35 @@ h1, h2, h3, h4 {
     padding: 1.5rem 1rem;
   }
 }
+
+/* Invited talks: lighter, slimmer rows than publications */
+.pub-group--talks .pub-list {
+  gap: 0.35rem;
+}
+
+.pub-group--talks .pub-item {
+  padding: 0.5rem var(--space-md);
+}
+
+.pub-group--talks .pub-content {
+  font-size: 0.85rem;
+}
+
+.pub-group--talks .pub-main {
+  gap: 0.1rem;
+}
+
+.pub-group--talks .pub-title {
+  font-weight: 500;
+}
+
+.pub-group--talks .pub-venue {
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-style: italic;
+}
+
+.pub-group--talks .pub-authors {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
