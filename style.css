@@ -794,25 +794,31 @@ h1, h2, h3, h4 {
   }
 }
 
-/* Invited talks: lighter, slimmer rows than publications */
-.pub-group--talks .pub-list {
+/* Invited talks & conference contributions: lighter, slimmer rows than journal articles */
+.pub-group--compact .pub-list {
   gap: 0.35rem;
 }
 
-.pub-group--talks .pub-item {
+.pub-group--compact .pub-item {
   padding: 0.5rem var(--space-md);
 }
 
-.pub-group--talks .pub-content {
+.pub-group--compact .pub-content {
   font-size: 0.85rem;
+  align-items: center;
 }
 
-.pub-group--talks .pub-main {
+.pub-group--compact .pub-main {
   gap: 0.1rem;
 }
 
-.pub-group--talks .pub-title {
+.pub-group--compact .pub-title {
   font-weight: 500;
+}
+
+.pub-group--compact .pub-authors {
+  font-size: 0.78rem;
+  color: var(--text-muted);
 }
 
 .pub-group--talks .pub-venue {
@@ -821,7 +827,15 @@ h1, h2, h3, h4 {
   font-style: italic;
 }
 
-.pub-group--talks .pub-authors {
-  font-size: 0.78rem;
-  color: var(--text-muted);
+/* Institution emblem on the right of each talk (white disc so dark-line
+   seals stay visible in dark mode) */
+.pub-logo {
+  display: block;
+  width: 30px;
+  height: 30px;
+  padding: 2px;
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 50%;
 }
