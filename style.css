@@ -831,8 +831,8 @@ h1, h2, h3, h4 {
    seals stay visible in dark mode) */
 .pub-logo {
   display: block;
-  width: 46px;
-  height: 46px;
+  width: 69px;
+  height: 69px;
   padding: 2px;
   object-fit: contain;
   background: #ffffff;
